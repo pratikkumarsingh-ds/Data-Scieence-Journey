@@ -1,0 +1,6 @@
+Equal: False
+Not Equal: True
+Greater than: True
+Less than: False
+Greater than or Equal: True
+Less than or Equal: False
