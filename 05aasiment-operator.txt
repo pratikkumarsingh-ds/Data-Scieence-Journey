@@ -1,0 +1,5 @@
+Initial value: 10
+Addition assignment: 15
+Subtraction assignment: 13
+Multiplication assignment: 26
+Division assignment: 13.0
