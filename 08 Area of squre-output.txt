@@ -1,0 +1,2 @@
+Enter the side of square: 5
+Area of Square = 25.0
